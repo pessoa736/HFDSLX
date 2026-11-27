@@ -1,6 +1,8 @@
 # HFDSLX
 
 > **Status: will be rewritten.** This is a first draft from January 2026. The code below works for simple cases but has design problems (listed at the end), and I plan to redo it. Don't depend on it.
+>
+> **Note:** I'm now building another web framework, [Action-Chainsaw](https://github.com/pessoa736/Action-Chainsaw) (DSLX + [Pegasus](https://github.com/EvandroLG/pegasus.lua)), which has its own HTML tag functions. Whether this library is rewritten or folded into it is still open.
 
 **HTML functions for [DSLX](https://github.com/pessoa736/DLuaXML)** (Davi System: Lua XML): one Lua function per HTML tag, each returning an HTML string, meant to be used as the tag functions behind DSLX markup (and in [PudimWeb](https://github.com/pessoa736/PudimWeb)).
 
