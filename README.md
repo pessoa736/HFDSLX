@@ -1,10 +1,10 @@
 # HFDSLX
 
-> **Status: will be rewritten.** This is a first draft from January 2026. The code below works for simple cases but has design problems (listed at the end), and I plan to redo it. Don't depend on it.
+> **Status: in development, will be rewritten.** This library stays active as a separate module. The current code is a first draft from January 2026: it works for simple cases but has design problems (listed at the end), and the next version will be redone. Don't depend on the current API yet.
 >
-> **Note:** I'm now building another web framework, [Action-Chainsaw](https://github.com/pessoa736/Action-Chainsaw) (DSLX + [Pegasus](https://github.com/EvandroLG/pegasus.lua)), which has its own HTML tag functions. Whether this library is rewritten or folded into it is still open.
+> **Role:** HFDSLX is meant to be the HTML tag layer of [Action-Chainsaw](https://github.com/pessoa736/Action-Chainsaw), my web framework built on DSLX and [Pegasus](https://github.com/EvandroLG/pegasus.lua). Keeping the tags in their own library keeps Action-Chainsaw modular: the framework handles pages and serving, HFDSLX handles turning tags into HTML.
 
-**HTML functions for [DSLX](https://github.com/pessoa736/DLuaXML)** (Davi System: Lua XML): one Lua function per HTML tag, each returning an HTML string, meant to be used as the tag functions behind DSLX markup (and in [PudimWeb](https://github.com/pessoa736/PudimWeb)).
+**HTML functions for [DSLX](https://github.com/pessoa736/DLuaXML)** (Davi System: Lua XML): one Lua function per HTML tag, each returning an HTML string, meant to be used as the tag functions behind DSLX markup.
 
 Formerly named `HFLua`. The module directory is still `HtmlFunctionsLua/`.
 
